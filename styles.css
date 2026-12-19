@@ -110,7 +110,6 @@ h2 {
   line-height: 1.5;
 }
 
-h2 span { display: inline-block; width: 32px; font-size: 27px; line-height: 1; text-align: center; }
 section > p { max-width: 1080px; margin-bottom: 16px; }
 .about-lead {
   max-width: 980px;
